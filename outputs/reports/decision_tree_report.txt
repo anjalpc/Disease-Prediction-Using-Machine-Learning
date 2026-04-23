@@ -1,0 +1,47 @@
+Decision Tree
+Test Accuracy: 0.3250
+
+                                                precision    recall  f1-score   support
+
+                                          AIDS       0.57      0.67      0.62         6
+                                          Acne       0.20      0.25      0.22         8
+                           Alcoholic hepatitis       0.00      0.00      0.00         2
+                                       Allergy       0.20      0.17      0.18         6
+                                     Arthritis       0.31      0.50      0.38        10
+                              Bronchial Asthma       0.29      0.20      0.24        10
+                          Cervical spondylosis       0.46      0.43      0.44        14
+                           Chronic cholestasis       0.25      0.29      0.27        14
+                                        Dengue       0.29      0.40      0.33        10
+                                      Diabetes       0.50      0.62      0.56         8
+                  Dimorphic hemorrhoids(piles)       0.33      0.36      0.34        14
+                                 Drug Reaction       0.25      0.38      0.30         8
+                                          GERD       0.08      0.12      0.10         8
+                               Gastroenteritis       0.36      0.33      0.35        12
+                                  Heart attack       0.42      0.42      0.42        12
+                                   Hepatitis A       0.67      0.25      0.36         8
+                                   Hepatitis B       0.18      0.12      0.15        16
+                                   Hepatitis C       0.43      0.43      0.43        14
+                                   Hepatitis D       0.25      0.38      0.30         8
+                                   Hepatitis E       0.36      0.50      0.42         8
+                                  Hypertension       0.35      0.44      0.39        16
+                               Hyperthyroidism       0.25      0.07      0.11        14
+                                  Hypoglycemia       0.30      0.30      0.30        10
+                                Hypothyroidism       0.27      0.38      0.32         8
+                                      Impetigo       0.59      0.62      0.61        16
+                                      Jaundice       0.00      0.00      0.00         6
+                                       Malaria       0.40      0.33      0.36        12
+                                      Migraine       0.17      0.17      0.17         6
+                                Osteoarthritis       0.20      0.17      0.18        12
+                  Paralysis (brain hemorrhage)       0.62      0.28      0.38        18
+                          Peptic ulcer disease       0.50      0.50      0.50         8
+                                     Pneumonia       0.22      0.20      0.21        10
+                                     Psoriasis       0.33      0.38      0.35         8
+                                  Tuberculosis       0.50      0.36      0.42        14
+                                       Typhoid       0.25      0.29      0.27        14
+                       Urinary tract infection       0.40      0.40      0.40        10
+                                Varicose veins       0.10      0.12      0.11         8
+Vertigo (Benign paroxysmal Positional Vertigo)       0.25      0.21      0.23        14
+
+                                      accuracy                           0.33       400
+                                     macro avg       0.32      0.32      0.31       400
+                                  weighted avg       0.34      0.33      0.32       400
